@@ -1,0 +1,266 @@
+# Five-Day Family Dinner Meal Plan & Grocery Budget
+
+## 1. Project Overview
+
+**Objective:** Develop a practical, budget-friendly five-day dinner plan using the available ingredients identified from the uploaded refrigerator photo, while minimizing additional grocery purchases.
+
+**Household Requirements:**
+- Family size: 4 people (2 adults and 2 children, aged 9 and 6).
+- Duration: 5 consecutive days.
+- Maximum preparation time: 30 minutes per meal.
+- Daily meals should be family-friendly, nutritious, and easy to prepare.
+- Minimal cooking equipment and cleanup are preferred due to the family's upcoming move.
+
+**Special Requirement – Day 3:**
+
+A guest named Sam will join the family for dinner, bringing the total number of people to 5. Sam has a severe nut allergy. All ingredients, packaging labels, sauces, bread products, and food preparation procedures must therefore be carefully checked to minimize the risk of accidental exposure and cross-contamination.
+
+**Total Grocery Budget: €60 maximum.**
+
+---
+
+## 2. Available Refrigerator Inventory
+
+Based on the uploaded refrigerator photograph, the following ingredients can be visually identified.
+
+| Food Category | Available Ingredients |
+|---|---|
+| Dairy Products | Skyr, yogurt, milk, cheese, assorted dairy products |
+| Protein | Eggs, packaged cold cuts or meat products |
+| Vegetables | Lettuce, carrots, tomatoes, bell peppers |
+| Fruits | Strawberries, grapes, apples, oranges, pineapple |
+| Condiments | Ketchup, mustard, mayonnaise, pickles, assorted sauces |
+| Beverages | Water, orange juice, soft drinks, almond milk |
+
+**Inventory Note:** This list is based on visible packaging and food items. Exact quantities, ingredients, expiration dates, and allergen warnings must be verified before use.
+
+Almond milk is visible in the refrigerator. It must not be used in Sam's meal or preparation area.
+
+---
+
+## 3. Five-Day Dinner Schedule
+
+### Day 1 – One-Pot Creamy Tomato Pasta
+
+**Preparation time:** 15–20 minutes  
+**Servings:** 4 people
+
+**Ingredients:**
+- Pasta
+- Fresh tomatoes
+- Grated carrots
+- Cheese
+- Milk or plain yogurt
+- Basic seasonings
+
+**Preparation:**
+1. Cook the pasta in a single pot.
+2. Add chopped tomatoes and grated carrots.
+3. Allow the ingredients to cook together until the pasta is tender.
+4. Stir in cheese and a small amount of milk or yogurt to create a creamy sauce.
+5. Season to taste and serve warm.
+
+**Equipment:** One cooking pot and one spoon.
+
+**Why this meal?** A quick, child-friendly dinner that requires minimal preparation and cleanup.
+
+---
+
+### Day 2 – Chicken and Vegetable Wraps
+
+**Preparation time:** 25 minutes  
+**Servings:** 4 people
+
+**Ingredients:**
+- Chicken breast
+- Tortilla wraps
+- Lettuce
+- Carrots
+- Tomatoes
+- Plain yogurt
+
+**Preparation:**
+1. Cut the chicken into small strips.
+2. Cook thoroughly in a frying pan with basic seasonings.
+3. Prepare the lettuce, tomatoes, and grated carrots.
+4. Mix plain yogurt with simple seasonings for a dressing.
+5. Fill the wraps with chicken and vegetables.
+6. Serve immediately.
+
+**Equipment:** One frying pan and one cutting board.
+
+**Why this meal?** A convenient, customizable dinner that allows children to choose their preferred fillings.
+
+---
+
+### Day 3 – Vegetable and Cheese Frittata
+
+<badge color="warning">Special Guest Dinner – 5 People</badge>
+
+**Preparation time:** Approximately 25 minutes  
+**Servings:** 5 people
+
+**Ingredients:**
+- 8 eggs
+- Cheese
+- Fresh tomatoes
+- Bell peppers
+- Grated carrots
+- Lettuce
+- Verified nut-safe bread, if required
+
+**Preparation:**
+1. Wash and prepare all vegetables using clean equipment.
+2. Beat the eggs in a clean mixing bowl.
+3. Add chopped tomatoes, bell peppers, carrots, and cheese.
+4. Pour the mixture into a clean frying pan.
+5. Cook until the eggs are fully set and thoroughly cooked.
+6. Serve with a fresh lettuce salad and verified safe bread.
+
+**Equipment:** One frying pan, one mixing bowl, and clean preparation utensils.
+
+**Allergy Safety Requirements:**
+
+Because Sam has a severe nut allergy:
+
+- Do not use almond milk or any nut-based ingredients.
+- Avoid pesto and any unverified ready-made sauces.
+- Check all product labels for nuts and precautionary statements such as "May contain nuts."
+- Verify bread, cheese, seasonings, and packaged ingredients before serving.
+- Avoid products with unclear allergen information.
+- Thoroughly wash hands, work surfaces, cookware, and utensils.
+- Prevent cross-contact with foods containing nuts.
+- Confirm Sam's specific allergy requirements and emergency procedures with her before preparing the meal.
+
+**Important:** If an ingredient cannot be verified as suitable for Sam, do not use it. For a severe allergy, ingredient checks alone cannot guarantee safety; follow Sam's established allergy-management guidance.
+
+---
+
+### Day 4 – Egg and Cheese Sandwiches
+
+**Preparation time:** 20 minutes  
+**Servings:** 4 people
+
+**Ingredients:**
+- Bread
+- Eggs
+- Cheese
+- Fresh tomatoes
+- Lettuce
+
+**Preparation:**
+1. Cook the eggs in a frying pan.
+2. Slice the tomatoes and prepare the lettuce.
+3. Place the eggs, cheese, and vegetables inside the bread.
+4. Toast the sandwiches if desired.
+5. Serve with fresh fruit.
+
+**Equipment:** One frying pan and a cutting board.
+
+**Why this meal?** An inexpensive, filling dinner that is easy to prepare and popular with children.
+
+---
+
+### Day 5 – Quick Homemade Bread Pizza
+
+**Preparation time:** 15 minutes  
+**Servings:** 4 people
+
+**Ingredients:**
+- Bread slices
+- Cheese
+- Fresh tomatoes
+- Bell peppers
+- Simple tomato sauce
+
+**Preparation:**
+1. Arrange the bread slices on a baking tray.
+2. Spread a thin layer of verified tomato sauce over each slice.
+3. Add chopped tomatoes and bell peppers.
+4. Sprinkle cheese on top.
+5. Bake until the cheese melts and the bread becomes lightly crispy.
+6. Serve warm.
+
+**Equipment:** One baking tray and an oven.
+
+**Why this meal?** A fun, affordable dinner that allows children to customize their own mini pizzas.
+
+---
+
+## 4. Supplementary Grocery Shopping List
+
+The shopping list focuses on missing ingredients only, making maximum use of the existing refrigerator inventory.
+
+**Estimated prices are illustrative and may vary by supermarket and location.**
+
+| Supermarket Aisle | Items to Purchase | Estimated Cost |
+|---|---|---:|
+| Pasta & Grains | 1 kg pasta, optional rice | €3.50 |
+| Meat & Poultry | 1 kg chicken breast | €9.00 |
+| Eggs | 12 eggs | €3.50 |
+| Bakery | Bread and tortilla wraps | €5.00 |
+| Dairy | Additional cheese | €4.00 |
+| Canned Goods & Sauces | Canned tomatoes and simple tomato sauce | €3.50 |
+| Fresh Vegetables | Additional vegetables as needed | €5.00 |
+| Herbs & Seasonings | Basic seasonings with verified ingredients | €3.00 |
+| Fresh Fruit | Additional fruit for children | €4.00 |
+| Salad & Produce | Additional salad ingredients | €3.00 |
+| **Total Estimated Cost** | | **€43.50** |
+
+### Grocery Budget Summary
+
+| Budget Item | Amount |
+|---|---:|
+| Maximum Budget | €60.00 |
+| Estimated Grocery Expenses | €43.50 |
+| Remaining Budget | €16.50 |
+
+**Budget Utilization:** Approximately 72.5%.
+
+The remaining €16.50 provides flexibility for price differences, additional ingredients, or unexpected grocery needs.
+
+---
+
+## 5. Daily Preparation Checklist
+
+| Day | Dinner | Preparation Time | Servings |
+|---|---|---:|---:|
+| Day 1 | One-Pot Creamy Tomato Pasta | 15–20 min | 4 |
+| Day 2 | Chicken and Vegetable Wraps | 25 min | 4 |
+| Day 3 | Vegetable and Cheese Frittata | 25 min | 5 |
+| Day 4 | Egg and Cheese Sandwiches | 20 min | 4 |
+| Day 5 | Quick Homemade Bread Pizza | 15 min | 4 |
+
+### Practical Meal Preparation Tips
+
+1. Check the refrigerator inventory before purchasing additional groceries.
+2. Wash and prepare vegetables in advance to reduce daily cooking time.
+3. Use simple recipes that require minimal kitchen equipment.
+4. Prioritize ingredients that are already available at home.
+5. Check expiration dates and food storage conditions.
+6. Keep the Day 3 allergy-safe preparation separate and carefully controlled.
+7. Stay within the €60 grocery budget.
+
+---
+
+## 6. Final Recommendations
+
+This five-day meal plan is designed to balance convenience, affordability, food variety, and family preferences.
+
+It makes effective use of the existing refrigerator inventory while keeping preparation times below 30 minutes per meal.
+
+The estimated shopping cost of €43.50 remains within the €60 budget, leaving €16.50 available for unexpected expenses.
+
+Most importantly, Day 3 requires additional attention because of Sam's severe nut allergy. All ingredients and preparation procedures must be verified before the meal is served.
+
+**Final Outcome:**
+- 5 planned family dinners.
+- 4 servings on regular days.
+- 5 servings on the guest dinner day.
+- Maximum preparation time of 30 minutes.
+- Minimal cooking equipment and cleanup.
+- Estimated grocery spending of €43.50.
+- Maximum permitted budget of €60.
+- Dedicated allergen-safety precautions for the guest.
+
+**The result is a practical, cost-conscious family dinner plan that supports a busy household during the upcoming relocation.**
