@@ -1,0 +1,22 @@
+1. NOTICE PERIOD IN THE LEASE
+The lease requires a notice period of 3 months according to Article 6.1.
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes
+- Reason(s): Job relocation by employer (Lumio moving HQ to Magrathea) and the property is located in a high-demand rental area (Light City).
+- Article(s) of the Housing Code: Article L-213 (1° and 2°)
+
+3. EARLIEST DEPARTURE
+- Letter sent: today
+- Estimated receipt by the landlord: in 2 days
+- Earliest possible departure: in 1 month from receipt date
+- Compatible with the move in 5 weeks: yes
+- Explanation: The reduced notice period is 1 month, starting upon receipt of the letter. 5 weeks equals 35 days, which provides enough time for the 1-month notice period to complete before moving.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Requires payment exclusively by direct debit | Article L-220 (a) |
+| Article 4.2 | Imposes a penalty of 10% per week for late payment | Article L-220 (b) |
+| Article 7.3 | Requires insurance exclusively with Vogon Insurance | Article L-220 (d) |
+| Article 7.5 | Strictly forbids keeping any pet whatsoever | Article L-220 (c) |
