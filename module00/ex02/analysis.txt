@@ -1,22 +1,87 @@
-1. NOTICE PERIOD IN THE LEASE
-The lease requires a notice period of 3 months according to Article 6.1.
+HOUSING CODE OF THE GALACTIC UNION
+Extract: Book II, Title I — Residential tenancies
+Version in force
 
-2. REDUCED NOTICE PERIOD
-- Possible: yes
-- Reason(s): Job relocation by employer (Lumio moving HQ to Magrathea) and the property is located in a high-demand rental area (Light City).
-- Article(s) of the Housing Code: Article L-213 (1° and 2°)
+==============================================================
 
-3. EARLIEST DEPARTURE
-- Letter sent: today
-- Estimated receipt by the landlord: in 2 days
-- Earliest possible departure: in 1 month from receipt date
-- Compatible with the move in 5 weeks: yes
-- Explanation: The reduced notice period is 1 month, starting upon receipt of the letter. 5 weeks equals 35 days, which provides enough time for the 1-month notice period to complete before moving.
+Article L-210 — Scope
+This title applies to any tenancy of an unfurnished home used as a main
+residence, on all member planets of the Galactic Union. Its provisions
+are mandatory: no contract may depart from them to the detriment of the
+tenant.
 
-4. FORBIDDEN CLAUSES
-| Lease clause (article) | What it says | Housing Code article that forbids it |
-|------------------------|--------------|--------------------------------------|
-| Article 4.1 | Requires payment exclusively by direct debit | Article L-220 (a) |
-| Article 4.2 | Imposes a penalty of 10% per week for late payment | Article L-220 (b) |
-| Article 7.3 | Requires insurance exclusively with Vogon Insurance | Article L-220 (d) |
-| Article 7.5 | Strictly forbids keeping any pet whatsoever | Article L-220 (c) |
+--------------------------------------------------------------
+
+Article L-212 — Tenant's notice
+The tenant may give notice at any time. The tenant must then respect a
+notice period of three months, except in the cases provided for in
+Article L-213.
+
+--------------------------------------------------------------
+
+Article L-213 — Reduced notice
+The notice period is reduced to one month in the following cases:
+
+  1° the home is located in a high-demand rental area, as listed in
+     the appendix to this title;
+  2° the tenant gets a first job, is relocated by their employer,
+     loses their job, or finds a new job after losing one;
+  3° the tenant's state of health, certified by a doctor, justifies a
+     change of home;
+  4° the tenant receives a galactic solidarity allowance.
+
+A tenant who claims a reduced notice period must state the reason in
+their notice letter and provide proof of it when sending the letter.
+Otherwise, the three-month notice period applies.
+
+--------------------------------------------------------------
+
+Article L-214 — Form of notice and start of the notice period
+Notice is given by recorded delivery with acknowledgement of receipt,
+by bailiff's notice, or by hand delivery against a signed receipt.
+
+The notice period starts on the day the landlord RECEIVES the notice
+letter.
+
+--------------------------------------------------------------
+
+Article L-215 — Rent during the notice period
+The tenant only owes rent and charges for the duration of the notice
+period, unless the home is occupied before the end of the notice period
+by a new tenant, with the landlord's agreement.
+
+--------------------------------------------------------------
+
+Article L-218 — Works
+The tenant may not alter the home without the landlord's written
+consent. However, the tenant may freely carry out improvements that do
+not amount to an alteration (painting, putting up shelves…).
+
+--------------------------------------------------------------
+
+Article L-220 — Forbidden clauses
+Any clause in a tenancy agreement is deemed unwritten if it:
+
+  a) requires the tenant to pay the rent by direct debit;
+  b) provides for penalties or fines for late payment of rent or
+     charges;
+  c) forbids the tenant from keeping a pet, except for species
+     classified as dangerous (in particular the Ravenous Bugblatter
+     Beast of Traal);
+  d) requires the tenant to take out insurance with an insurer chosen
+     by the landlord;
+  e) makes the tenant pay for drawing up the inventory of fixtures,
+     when it is carried out by the landlord.
+
+A clause deemed unwritten has no effect: the rest of the contract
+continues to apply.
+
+==============================================================
+
+APPENDIX — High-demand rental areas (list in force)
+
+  - Light City (Ursa Minor Beta)
+  - Port Brasta (Ursa Minor Beta)
+  - Han Wavel (Han Wavel system)
+  - Administrative capital of the Vogsphere
+
